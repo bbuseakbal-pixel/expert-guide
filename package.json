@@ -13,6 +13,7 @@
     "vo:build": "tsx scripts/build-vo.ts && npm run audio:manifest",
     "predev": "npm run -s audio:manifest",
     "preview": "npm run -s audio:manifest && SCALE=0.5 CRF=26 OUT=out/onizleme_540p.mp4 D=out/preview_chunks bash scripts/render-final.sh",
+    "kapak": "mkdir -p youtube && remotion still Kapak youtube/kapak_a.png --props='{\"variant\":\"a\"}' && remotion still Kapak youtube/kapak_b.png --props='{\"variant\":\"b\"}'",
     "final": "npm run -s audio:manifest && bash scripts/render-final.sh"
   },
   "dependencies": {

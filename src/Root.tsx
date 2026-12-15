@@ -4,6 +4,7 @@ import { z } from "zod";
 import { FPS, HEIGHT, WIDTH } from "./data/scenes";
 import { TIMELINE, TOTAL_FRAMES } from "./data/build";
 import { SceneBlock, SuYukseliyor } from "./compositions/SuYukseliyor";
+import { Kapak, kapakSchema } from "./compositions/Kapak";
 import "./theme";
 
 const sahneSchema = z.object({ sceneId: z.string() });
@@ -26,5 +27,6 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={60}
       calculateMetadata={({ props }) => ({ durationInFrames: TIMELINE.find((s) => s.id === props.sceneId)?.durationInFrames ?? 60 })}
     />
+    <Composition id="Kapak" component={Kapak} schema={kapakSchema} defaultProps={{ variant: "a" as const }} fps={FPS} width={1280} height={720} durationInFrames={1} />
   </>
 );
