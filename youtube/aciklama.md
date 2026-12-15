@@ -56,7 +56,7 @@ Kerem hakkında ilk ne zaman şüphelendin? 🔑
 
 ## Kapak görselleri
 
-- `youtube/kapak_a.png` — iki kapı, su seviyesi, "A MI, B Mİ?" (karar + merak)
+- `youtube/kapak_a.png` — iki kapı, su seviyesi, "HANGİ ÇIKIŞI TERCİH EDERSİN? A MI, B Mİ?" (karar + merak)
 - `youtube/kapak_b.png` — Kerem ve anahtarlık, "ONA GÜVENME" (gizem + karakter)
 
 YouTube Studio'da **"Test ve karşılaştır"** ile ikisini birden yükleyebilirsin;

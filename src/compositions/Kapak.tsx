@@ -68,13 +68,14 @@ const VariantA: React.FC = () => (
     {/* Altta mavi su tonu */}
     <AbsoluteFill style={{ background: "linear-gradient(transparent 58%, rgba(30,120,220,0.38) 72%, rgba(5,30,70,0.85) 100%)" }} />
     <Vignette strength={0.75} />
-    <DoorLetter x={482} y={318} letter="A" color={C.green} />
-    <DoorLetter x={830} y={318} letter="B" color={C.amber} />
+    <DoorLetter x={482} y={290} letter="A" color={C.green} />
+    <DoorLetter x={830} y={290} letter="B" color={C.amber} />
     <Gauge value={52} />
     <div style={{ position: "absolute", left: 110, top: 34, padding: "4px 18px", background: C.red, color: "#fff", fontFamily: FONT_MONO, fontWeight: 700, fontSize: 30, letterSpacing: 3 }}>
       ● SU YÜKSELİYOR
     </div>
-    <div style={{ position: "absolute", left: 0, right: 0, bottom: 26, textAlign: "center", fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 150, lineHeight: 1, color: "#fff", ...stroke("#000", 10) }}>
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: 22, textAlign: "center", fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 132, lineHeight: 1, color: "#fff", ...stroke("#000", 10) }}>
+      <div style={{ fontSize: 74, marginBottom: 6, ...stroke("#000", 8) }}>HANGİ ÇIKIŞI TERCİH EDERSİN?</div>
       <span style={{ color: C.green }}>A</span> MI, <span style={{ color: C.amber }}>B</span> Mİ?
     </div>
   </AbsoluteFill>
