@@ -5,6 +5,7 @@ import { FPS, HEIGHT, WIDTH } from "./data/scenes";
 import { TIMELINE, TOTAL_FRAMES } from "./data/build";
 import { SceneBlock, SuYukseliyor } from "./compositions/SuYukseliyor";
 import { Kapak, kapakSchema } from "./compositions/Kapak";
+import { Fragman, FRAGMAN_DURATION, FRAGMAN_FPS } from "./compositions/Fragman";
 import "./theme";
 
 const sahneSchema = z.object({ sceneId: z.string() });
@@ -27,6 +28,8 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={60}
       calculateMetadata={({ props }) => ({ durationInFrames: TIMELINE.find((s) => s.id === props.sceneId)?.durationInFrames ?? 60 })}
     />
+    {/* YouTube Shorts fragmanı (dikey): npm run shorts */}
+    <Composition id="Fragman" component={Fragman} durationInFrames={FRAGMAN_DURATION} fps={FRAGMAN_FPS} width={1080} height={1920} />
     <Composition id="Kapak" component={Kapak} schema={kapakSchema} defaultProps={{ variant: "a" as const }} fps={FPS} width={1280} height={720} durationInFrames={1} />
   </>
 );

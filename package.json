@@ -14,6 +14,7 @@
     "predev": "npm run -s audio:manifest",
     "preview": "npm run -s audio:manifest && SCALE=0.5 CRF=26 OUT=out/onizleme_540p.mp4 D=out/preview_chunks bash scripts/render-final.sh",
     "kapak": "mkdir -p youtube && remotion still Kapak youtube/kapak_a.png --props='{\"variant\":\"a\"}' && remotion still Kapak youtube/kapak_b.png --props='{\"variant\":\"b\"}'",
+    "shorts": "remotion render Fragman out/Fragman_Shorts.mp4 --codec=h264 --crf=20 --audio-bitrate=256k",
     "final": "npm run -s audio:manifest && bash scripts/render-final.sh"
   },
   "dependencies": {
